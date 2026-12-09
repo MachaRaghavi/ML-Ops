@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  build_barchart:
+    cmd: python generate_chart.py
+    deps:
+    - path: data/retail_sales.csv
+      hash: md5
+      md5: 1ee49f15e37486d18ce4547b69c6f2f8
+      size: 50672
+    - path: generate_chart.py
+      hash: md5
+      md5: 90ae7c4d87b4f0e69e8a64637359d779
+      size: 1609
+    outs:
+    - path: total_amount_barchart.png
+      hash: md5
+      md5: bc040ea9efd9f7d4ad9a951926485b9f
+      size: 102707
